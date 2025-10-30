@@ -1,0 +1,310 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Eitan Tuchin | Software Engineer</title>
+    <link rel="stylesheet" href="css/style.css">
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+    <link href="https://fonts.googleapis.com/css2?family=Inter:wght@300;400;600;700&display=swap" rel="stylesheet">
+</head>
+<body>
+    <!-- Three.js Canvas -->
+    <canvas id="webgl-canvas"></canvas>
+
+    <!-- Navigation -->
+    <nav class="navbar">
+        <div class="nav-container">
+            <a href="#hero" class="logo">ET</a>
+            <ul class="nav-links">
+                <li><a href="#about">About</a></li>
+                <li><a href="#experience">Experience</a></li>
+                <li><a href="#projects">Projects</a></li>
+                <li><a href="#skills">Skills</a></li>
+                <li><a href="#contact">Contact</a></li>
+            </ul>
+        </div>
+    </nav>
+
+    <!-- Hero Section -->
+    <section id="hero" class="hero">
+        <div class="hero-content">
+            <h1 class="hero-title">
+                <span class="hero-greeting">Hi, I'm</span>
+                <span class="hero-name">Eitan Tuchin</span>
+            </h1>
+            <p class="hero-subtitle">Software Engineer & Full-Stack Developer</p>
+            <p class="hero-description">Computer Science student at Iowa State University crafting innovative solutions</p>
+            <div class="hero-cta">
+                <a href="#projects" class="btn btn-primary">View My Work</a>
+                <a href="#contact" class="btn btn-secondary">Get In Touch</a>
+            </div>
+        </div>
+        <div class="scroll-indicator">
+            <span>Scroll</span>
+            <div class="scroll-line"></div>
+        </div>
+    </section>
+
+    <!-- About Section -->
+    <section id="about" class="section about-section">
+        <div class="container">
+            <h2 class="section-title">About Me</h2>
+            <div class="about-content">
+                <div class="about-text">
+                    <p>I'm a Computer Science student at <strong>Iowa State University</strong> with a <strong>3.84 GPA</strong>, graduating in December 2025. I'm passionate about building scalable applications and solving complex problems.</p>
+                    <p>With internship experience at <strong>Belvedere Trading</strong> and <strong>Verizon</strong>, I've developed expertise in full-stack development, cloud architecture, and data processing.</p>
+                    <div class="education-highlight">
+                        <h3>Education</h3>
+                        <p><strong>Iowa State University</strong></p>
+                        <p>B.S. in Computer Science & Minor in Data Science</p>
+                        <p class="education-details">GPA: 3.84 | Dean's List | Honors Student</p>
+                        <p class="education-dates">Aug 2022 - Dec 2025</p>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- Experience Section -->
+    <section id="experience" class="section experience-section">
+        <div class="container">
+            <h2 class="section-title">Work Experience</h2>
+            <div class="timeline">
+                <!-- Belvedere Trading -->
+                <div class="timeline-item">
+                    <div class="timeline-marker"></div>
+                    <div class="timeline-content">
+                        <div class="timeline-header">
+                            <h3>Software Engineering Intern</h3>
+                            <span class="timeline-date">Jun 2025 - Aug 2025</span>
+                        </div>
+                        <h4 class="company">Belvedere Trading | Chicago, IL</h4>
+                        <ul class="timeline-details">
+                            <li>Optimized and built Python scripts to enhance trading data dashboards and to process, transform, and validate data</li>
+                            <li>Used Plotly to improve dashboards and BigQuery for efficient data processing</li>
+                            <li>Collaborated in all stages of development: sprint planning, standups, CI/CD, testing, and merge requests</li>
+                            <li>Gained experience developing low-latency applications and cross-team collaboration</li>
+                        </ul>
+                        <div class="tech-tags">
+                            <span class="tech-tag">Python</span>
+                            <span class="tech-tag">Plotly</span>
+                            <span class="tech-tag">BigQuery</span>
+                            <span class="tech-tag">GitLab</span>
+                        </div>
+                    </div>
+                </div>
+
+                <!-- Verizon -->
+                <div class="timeline-item">
+                    <div class="timeline-marker"></div>
+                    <div class="timeline-content">
+                        <div class="timeline-header">
+                            <h3>Software Engineering Intern</h3>
+                            <span class="timeline-date">Jun 2024 - Aug 2024</span>
+                        </div>
+                        <h4 class="company">Verizon Communications | Remote</h4>
+                        <ul class="timeline-details">
+                            <li>Designed an application that 100s of teams within Verizon use to lower costs of their workloads</li>
+                            <li>Experienced the code development life cycle and leveraged various technologies to deliver a viable product</li>
+                            <li>Delivered multiple presentations for large audiences to summarize the work done</li>
+                            <li>Participated in daily/weekly standup meetings with the Cloud Architecture team</li>
+                        </ul>
+                        <div class="tech-tags">
+                            <span class="tech-tag">React</span>
+                            <span class="tech-tag">Python</span>
+                            <span class="tech-tag">Flask</span>
+                            <span class="tech-tag">MySQL</span>
+                        </div>
+                    </div>
+                </div>
+
+                <!-- Tutor -->
+                <div class="timeline-item">
+                    <div class="timeline-marker"></div>
+                    <div class="timeline-content">
+                        <div class="timeline-header">
+                            <h3>Computer Science Tutor</h3>
+                            <span class="timeline-date">Aug 2023 - May 2025</span>
+                        </div>
+                        <h4 class="company">Iowa State University | Ames, IA</h4>
+                        <ul class="timeline-details">
+                            <li>Successfully tutored 10-20 students on a weekly basis</li>
+                            <li>Problem-solved and used critical thinking skills to help clients in a professional manner</li>
+                            <li>Helped clients understand technical concepts and resolve problems in their classes</li>
+                        </ul>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- Projects Section -->
+    <section id="projects" class="section projects-section">
+        <div class="container">
+            <h2 class="section-title">Featured Projects</h2>
+            <div class="projects-grid">
+                <!-- CloudDome -->
+                <div class="project-card">
+                    <div class="project-number">01</div>
+                    <h3 class="project-title">CloudDome</h3>
+                    <p class="project-date">Mar 2025 - Apr 2025</p>
+                    <p class="project-description">A web application that provides comprehensive security assessments for AWS accounts, examining the 11 most critical AWS services with thorough security protocols.</p>
+                    <ul class="project-highlights">
+                        <li>Leveraged Google Cloud hosting tools with Docker/JS backend</li>
+                        <li>Implemented standard encryption and decryption protocols</li>
+                        <li>Integrated VertexAI and Gemini for enhanced analysis</li>
+                    </ul>
+                    <div class="tech-tags">
+                        <span class="tech-tag">Vue</span>
+                        <span class="tech-tag">Firebase</span>
+                        <span class="tech-tag">Docker</span>
+                        <span class="tech-tag">VertexAI</span>
+                        <span class="tech-tag">Cloud Run</span>
+                    </div>
+                </div>
+
+                <!-- iOS Chabad App -->
+                <div class="project-card">
+                    <div class="project-number">02</div>
+                    <h3 class="project-title">iOS Chabad of Ames App</h3>
+                    <p class="project-date">Dec 2024 - Jan 2025</p>
+                    <p class="project-description">Full-stack iOS application for the Jewish community in Ames, achieving a 5-star rating with 1000s of impressions and zero crashes since launch.</p>
+                    <ul class="project-highlights">
+                        <li>Built from scratch using Swift/SwiftUI</li>
+                        <li>Firebase backend for data storage and push notifications</li>
+                        <li>Published on App Store with exceptional user feedback</li>
+                    </ul>
+                    <div class="tech-tags">
+                        <span class="tech-tag">Swift</span>
+                        <span class="tech-tag">SwiftUI</span>
+                        <span class="tech-tag">Firebase</span>
+                        <span class="tech-tag">Xcode</span>
+                    </div>
+                </div>
+
+                <!-- Workload Placement -->
+                <div class="project-card">
+                    <div class="project-number">03</div>
+                    <h3 class="project-title">Workload Placement Tool</h3>
+                    <p class="project-date">Jun 2024 - Aug 2024</p>
+                    <p class="project-description">Full-stack application utilizing a decision tree to guide users through workload placement decisions, with GenAI-powered recommendations for on-prem vs cloud deployment.</p>
+                    <ul class="project-highlights">
+                        <li>Integrated Gemini AI model for intelligent recommendations</li>
+                        <li>Established CI/CD best practices using GitLab and Jira</li>
+                        <li>Built scalable backend with Python and Flask</li>
+                    </ul>
+                    <div class="tech-tags">
+                        <span class="tech-tag">React</span>
+                        <span class="tech-tag">Flask</span>
+                        <span class="tech-tag">Python</span>
+                        <span class="tech-tag">MySQL</span>
+                        <span class="tech-tag">Gemini AI</span>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- Skills Section -->
+    <section id="skills" class="section skills-section">
+        <div class="container">
+            <h2 class="section-title">Technical Skills</h2>
+            <div class="skills-grid">
+                <div class="skill-category">
+                    <h3>Languages</h3>
+                    <div class="skill-tags">
+                        <span class="skill-tag">Python</span>
+                        <span class="skill-tag">JavaScript</span>
+                        <span class="skill-tag">TypeScript</span>
+                        <span class="skill-tag">Java</span>
+                        <span class="skill-tag">C/C++</span>
+                        <span class="skill-tag">Swift</span>
+                        <span class="skill-tag">SQL</span>
+                        <span class="skill-tag">R</span>
+                        <span class="skill-tag">Dart</span>
+                    </div>
+                </div>
+
+                <div class="skill-category">
+                    <h3>Frameworks & Libraries</h3>
+                    <div class="skill-tags">
+                        <span class="skill-tag">React</span>
+                        <span class="skill-tag">Flask</span>
+                        <span class="skill-tag">Express/Node.js</span>
+                        <span class="skill-tag">SwiftUI</span>
+                        <span class="skill-tag">Flutter</span>
+                        <span class="skill-tag">Pandas</span>
+                        <span class="skill-tag">NumPy</span>
+                        <span class="skill-tag">Tailwind</span>
+                    </div>
+                </div>
+
+                <div class="skill-category">
+                    <h3>Tools & Technologies</h3>
+                    <div class="skill-tags">
+                        <span class="skill-tag">Git/GitHub</span>
+                        <span class="skill-tag">Docker</span>
+                        <span class="skill-tag">AWS</span>
+                        <span class="skill-tag">GCP</span>
+                        <span class="skill-tag">Firebase</span>
+                        <span class="skill-tag">Postman</span>
+                        <span class="skill-tag">Jira</span>
+                        <span class="skill-tag">Figma</span>
+                    </div>
+                </div>
+
+                <div class="skill-category">
+                    <h3>Databases</h3>
+                    <div class="skill-tags">
+                        <span class="skill-tag">MongoDB</span>
+                        <span class="skill-tag">MySQL</span>
+                        <span class="skill-tag">BigQuery</span>
+                        <span class="skill-tag">RxDB</span>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- Contact Section -->
+    <section id="contact" class="section contact-section">
+        <div class="container">
+            <h2 class="section-title">Get In Touch</h2>
+            <div class="contact-content">
+                <p class="contact-intro">I'm currently looking for new opportunities and my inbox is always open. Whether you have a question or just want to say hi, I'll try my best to get back to you!</p>
+                <div class="contact-links">
+                    <a href="mailto:eitantuchin@gmail.com" class="contact-link">
+                        <span class="contact-icon">✉</span>
+                        <span>eitantuchin@gmail.com</span>
+                    </a>
+                    <a href="tel:515-357-0490" class="contact-link">
+                        <span class="contact-icon">📞</span>
+                        <span>515-357-0490</span>
+                    </a>
+                    <a href="https://linkedin.com/in/eitantuchin" target="_blank" class="contact-link">
+                        <span class="contact-icon">💼</span>
+                        <span>linkedin.com/in/eitantuchin</span>
+                    </a>
+                    <a href="https://github.com/eitantuchin" target="_blank" class="contact-link">
+                        <span class="contact-icon">💻</span>
+                        <span>github.com/eitantuchin</span>
+                    </a>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- Footer -->
+    <footer class="footer">
+        <p>Designed & Built by Eitan Tuchin</p>
+        <p>&copy; 2025 All rights reserved</p>
+    </footer>
+
+    <!-- Scripts -->
+    <script src="https://cdnjs.cloudflare.com/ajax/libs/three.js/r128/three.min.js"></script>
+    <script src="js/three-scene.js"></script>
+    <script src="js/main.js"></script>
+</body>
+</html>
